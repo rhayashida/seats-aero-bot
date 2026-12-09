@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "requestCount": 14,
+  "date": "2026-12-09",
+  "requestCount": 6,
   "notified": {
     "3KtP7VjijIer877XvbNFjYNDw3k": {
       "notifiedAt": "2026-10-19T15:24:07.405Z"
@@ -16,6 +16,9 @@
     },
     "3MXEdYFMxWOwRVH76WlNjwlnKEz": {
       "notifiedAt": "2026-11-28T07:35:44.279Z"
+    },
+    "3NDl4gysaa8Lrr2uTyqbyznu4SQ": {
+      "notifiedAt": "2026-12-09T04:42:47.700Z"
     }
   }
 }
